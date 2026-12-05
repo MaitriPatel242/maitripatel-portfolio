@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+public/favicon-preview.png
+.env*
+!.env.example
+.DS_Store
+.openclaude/

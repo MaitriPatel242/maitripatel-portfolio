@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <rect x="80" y="90" width="640" height="270" rx="16" fill="rgba(192,132,252,0.12)" stroke="rgba(192,132,252,0.4)" stroke-width="2"/>
+  <text x="400" y="220" text-anchor="middle" fill="#e9d5ff" font-family="system-ui,sans-serif" font-size="42" font-weight="700">DataSetu</text>
+  <text x="400" y="265" text-anchor="middle" fill="#c084fc" font-family="system-ui,sans-serif" font-size="18">Data Migration Platform</text>
+</svg>
