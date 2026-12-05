@@ -2,6 +2,9 @@
 
 Personal portfolio of **Maitri Patel**, Software Developer at Kenexai.
 
+🔗 **Live:** [maitri-portfolio-seven.vercel.app](https://maitri-portfolio-seven.vercel.app/)  
+📦 **GitHub:** [MaitriPatel242/maitri-portfolio](https://github.com/MaitriPatel242/maitri-portfolio)
+
 ## Tech stack
 
 - Next.js (static export)
