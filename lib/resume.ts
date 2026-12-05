@@ -10,7 +10,7 @@ export const resumeData = {
     github: 'github.com/MaitriPatel242',
     linkedin: 'linkedin.com/in/maitri-patel-b64378256',
     stackoverflow: '',
-    portfolio: 'maitri-portfolio-seven.vercel.app',
+    portfolio: 'maitripatel-portfolio.vercel.app',
   },
   summary:
     'Software Developer at Kenexai with hands-on experience building scalable web applications using React.js, Next.js, Django REST Framework, Node.js, and PostgreSQL. Started as a Software Developer intern (Dec 2024 – June 2026) and converted to full-time in June 2026. Experienced in role-based dashboards, structured workflows, JWT authentication, and data-driven interfaces.',

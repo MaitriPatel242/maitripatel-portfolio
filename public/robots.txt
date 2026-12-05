@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maitri-portfolio-seven.vercel.app/sitemap.xml
+Sitemap: https://maitripatel-portfolio.vercel.app/sitemap.xml

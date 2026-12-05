@@ -12,8 +12,8 @@ describe('imgSrc', () => {
   })
 
   it('prepends base path when set', () => {
-    process.env.NEXT_PUBLIC_BASE_PATH = '/maitri-portfolio'
-    expect(imgSrc('/images/photo.png')).toBe('/maitri-portfolio/images/photo.png')
+    process.env.NEXT_PUBLIC_BASE_PATH = '/maitripatel-portfolio'
+    expect(imgSrc('/images/photo.png')).toBe('/maitripatel-portfolio/images/photo.png')
   })
 
   it('handles empty string base path', () => {

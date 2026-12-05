@@ -15,7 +15,7 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://maitri-portfolio-seven.vercel.app'
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://maitripatel-portfolio.vercel.app'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

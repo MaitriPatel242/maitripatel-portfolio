@@ -1,5 +1,5 @@
 const isGitHubPages = process.env.GITHUB_PAGES === 'true'
-const repo = 'maitri-portfolio'
+const repo = 'maitripatel-portfolio'
 const basePath = isGitHubPages ? `/${repo}` : ''
 
 /** @type {import('next').NextConfig} */

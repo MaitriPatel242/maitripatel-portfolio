@@ -2,8 +2,8 @@
 
 Personal portfolio of **Maitri Patel**, Software Developer at Kenexai.
 
-🔗 **Live:** [maitri-portfolio-seven.vercel.app](https://maitri-portfolio-seven.vercel.app/)  
-📦 **GitHub:** [MaitriPatel242/maitri-portfolio](https://github.com/MaitriPatel242/maitri-portfolio)
+🔗 **Live:** [maitripatel-portfolio.vercel.app](https://maitripatel-portfolio.vercel.app/)  
+📦 **GitHub:** [MaitriPatel242/maitripatel-portfolio](https://github.com/MaitriPatel242/maitripatel-portfolio)
 
 ## Tech stack
 
@@ -32,7 +32,7 @@ Static output is written to `out/` (used by Vercel).
 ## Deploy
 
 - **Vercel:** connect this GitHub repo — `vercel.json` serves the `out/` directory
-- **GitHub Pages (optional):** set `GITHUB_PAGES=true` so the base path becomes `/maitri-portfolio`
+- **GitHub Pages (optional):** set `GITHUB_PAGES=true` so the base path becomes `/maitripatel-portfolio`
 
 ## Contact
 

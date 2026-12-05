@@ -7,3 +7,4 @@ public/favicon-preview.png
 !.env.example
 .DS_Store
 .openclaude/
+.vercel
