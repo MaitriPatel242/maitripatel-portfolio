@@ -1,12 +1,79 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#3b0764"/>
-      <stop offset="100%" stop-color="#1e1b4b"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b2e"/>
+      <stop offset="60%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
     </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="800" height="450" fill="url(#g)"/>
-  <rect x="80" y="90" width="640" height="270" rx="16" fill="rgba(192,132,252,0.12)" stroke="rgba(192,132,252,0.4)" stroke-width="2"/>
-  <text x="400" y="220" text-anchor="middle" fill="#e9d5ff" font-family="system-ui,sans-serif" font-size="42" font-weight="700">DataSetu</text>
-  <text x="400" y="265" text-anchor="middle" fill="#c084fc" font-family="system-ui,sans-serif" font-size="18">Data Migration Platform</text>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <g stroke="rgba(196,181,253,0.07)"><path d="M0 75H800M0 150H800M0 225H800M0 300H800M0 375H800M100 0V450M200 0V450M300 0V450M400 0V450M500 0V450M600 0V450M700 0V450"/></g>
+
+  <!-- legacy databases -->
+  <g>
+    <g transform="translate(70 90)">
+      <ellipse cx="55" cy="18" rx="55" ry="18" fill="#f59e0b" fill-opacity="0.9"/>
+      <path d="M0 18v58c0 10 25 18 55 18s55-8 55-18V18c0 10-25 18-55 18S0 28 0 18z" fill="#b45309"/>
+      <path d="M0 46c0 10 25 18 55 18s55-8 55-18" fill="none" stroke="#fde68a" stroke-opacity="0.5"/>
+      <path d="M0 72c0 10 25 18 55 18s55-8 55-18" fill="none" stroke="#fde68a" stroke-opacity="0.5"/>
+    </g>
+    <g transform="translate(70 235)">
+      <rect width="110" height="84" rx="10" fill="#1f2937" stroke="#f59e0b" stroke-opacity="0.6"/>
+      <rect x="12" y="14" width="86" height="8" rx="4" fill="#f59e0b" fill-opacity="0.7"/>
+      <rect x="12" y="32" width="64" height="8" rx="4" fill="rgba(253,230,138,0.4)"/>
+      <rect x="12" y="50" width="76" height="8" rx="4" fill="rgba(253,230,138,0.4)"/>
+      <rect x="12" y="68" width="40" height="8" rx="4" fill="rgba(253,230,138,0.4)"/>
+    </g>
+    <text x="125" y="72" text-anchor="middle" fill="#fcd34d" font-family="system-ui,sans-serif" font-size="12" letter-spacing="2">LEGACY</text>
+  </g>
+
+  <!-- flows to AI hub -->
+  <g fill="none" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9">
+    <path d="M190 150 C 260 150, 270 225, 330 225"/>
+    <path d="M190 277 C 260 277, 270 225, 330 225"/>
+    <path d="M470 225 C 530 225, 540 150, 610 150"/>
+    <path d="M470 225 C 530 225, 540 277, 610 277"/>
+  </g>
+
+  <!-- central AI transformer -->
+  <g transform="translate(400 225)">
+    <circle r="92" fill="rgba(192,132,252,0.08)" stroke="rgba(192,132,252,0.3)" stroke-dasharray="4 6"/>
+    <circle r="66" fill="rgba(34,211,238,0.07)" stroke="rgba(34,211,238,0.35)"/>
+    <rect x="-52" y="-52" width="104" height="104" rx="24" fill="#1e1b4b" stroke="#c084fc" stroke-width="2"/>
+    <g fill="none" stroke="#e9d5ff" stroke-width="2.5" stroke-linecap="round">
+      <path d="M-22 -8h44M-22 8h44"/>
+      <path d="M12 -20l12 12-12 12M-12 4l-12 12 12 12" transform="translate(0 -4)"/>
+    </g>
+    <g fill="#22d3ee"><circle cx="-34" cy="-34" r="3"/><circle cx="34" cy="-34" r="3"/><circle cx="-34" cy="34" r="3"/><circle cx="34" cy="34" r="3"/></g>
+  </g>
+  <text x="400" y="352" text-anchor="middle" fill="#d8b4fe" font-family="system-ui,sans-serif" font-size="12" letter-spacing="2">SCHEMA TRANSLATION</text>
+
+  <!-- databricks-style lakehouse -->
+  <g transform="translate(620 105)">
+    <g fill="none" stroke-width="3" stroke-linejoin="round">
+      <path d="M60 0 L110 22 L60 44 L10 22 Z" fill="#ef4444" fill-opacity="0.9" stroke="#fecaca" stroke-opacity="0.6"/>
+      <path d="M10 44 L60 66 L110 44" stroke="#fb7185"/>
+      <path d="M10 66 L60 88 L110 66" stroke="#f43f5e"/>
+      <path d="M10 88 L60 110 L110 88" stroke="#e11d48"/>
+    </g>
+    <text x="60" y="140" text-anchor="middle" fill="#fda4af" font-family="system-ui,sans-serif" font-size="12" letter-spacing="2">DATABRICKS</text>
+  </g>
+  <!-- reconciliation card -->
+  <g transform="translate(610 262)">
+    <rect width="130" height="82" rx="12" fill="#1e1b4b" stroke="rgba(196,181,253,0.4)"/>
+    <text x="14" y="24" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="10" letter-spacing="1">RECONCILED</text>
+    <text x="14" y="52" fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="700">98.6%</text>
+    <rect x="14" y="62" width="102" height="6" rx="3" fill="rgba(196,181,253,0.2)"/>
+    <rect x="14" y="62" width="100" height="6" rx="3" fill="url(#flow)"/>
+  </g>
 </svg>

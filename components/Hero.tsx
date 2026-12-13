@@ -104,24 +104,17 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="flex items-center justify-center gap-4 mb-5"
+            className="flex items-center justify-center mb-5"
           >
             <p className="text-indigo-400 font-mono text-base md:text-lg tracking-widest">
               Hi there, I&apos;m
             </p>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-medium">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-              </span>
-              Open to work
-            </span>
           </motion.div>
 
           <h1
             ref={nameRef}
             aria-label="Maitri Patel"
-            className="text-6xl md:text-8xl lg:text-9xl font-bold mb-4 overflow-hidden leading-none"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 overflow-hidden leading-tight"
           >
             {'Maitri'.split('').map((char, i) => (
               <span
@@ -171,6 +164,16 @@ export default function Hero() {
               </a>
             </MagneticButton>
           </motion.div>
+
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 1.4 }}
+            className="mt-6 inline-flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400"
+          >
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" aria-hidden />
+            Open to new opportunities
+          </motion.p>
         </div>
 
         {/* Terminal sits below the centered content, not affecting vertical centering */}

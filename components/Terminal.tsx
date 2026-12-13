@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, KeyboardEvent } from 'react'
 import { motion } from 'framer-motion'
 import { resumeData } from '@/lib/resume'
-
+import { RESUME_URL } from './DownloadResumeButton'
 type Line = { type: 'input' | 'output' | 'error'; text: string }
 
 const RESPONSES: Record<string, string[]> = {
@@ -20,7 +20,7 @@ const RESPONSES: Record<string, string[]> = {
     '  Tools      → Git, GitHub, VS Code',
   ],
   projects: [
-    '  1. RCF Portal     Smart exam & interview     (React, Django REST, PostgreSQL)',
+    '  1. RCF Platform   Assessment & hiring        (React, Django REST, PostgreSQL)',
     '  2. DataSetu       Data migration platform    (Next.js, shadcn/ui)',
     '  3. BookNGo        Travel booking             (React, Django REST, PostgreSQL)',
     '  4. DBQuery        AI dataset chatbot         (React.js)',
@@ -39,8 +39,8 @@ const RESPONSES: Record<string, string[]> = {
     resumeData.contact.github && `  GitHub    → ${resumeData.contact.github}`,
   ].filter(Boolean) as string[],
   resume: [
-    '  Preparing your download...',
-    '  CV will download in a moment.',
+    '  Opening my CV in a new tab...',
+    '  You can download it from the PDF viewer.',
   ],
   help: [
     '  Available commands:',
@@ -72,17 +72,23 @@ export default function Terminal() {
 
   useEffect(() => {
     let i = 0
+    let timer: ReturnType<typeof setTimeout> | undefined
+    setLines([])
     const tick = () => {
       if (i < BOOT_LINES.length) {
         const text = BOOT_LINES[i]
         setLines((prev) => [...prev, { type: 'output', text }])
         i++
-        setTimeout(tick, 120)
+        timer = setTimeout(tick, 120)
       } else {
         setBooted(true)
       }
     }
     tick()
+    // Cleanup stops the boot sequence from running twice (React Strict Mode in dev).
+    return () => {
+      if (timer) clearTimeout(timer)
+    }
   }, [])
 
   useEffect(() => {
@@ -106,14 +112,7 @@ export default function Terminal() {
     if (response) {
       if (trimmed === 'resume') {
         setLines((prev) => [...prev, ...response.map((t) => ({ type: 'output' as const, text: t }))])
-        const { generateResumePdf } = await import('@/lib/generateResumePdf')
-        const blob = await generateResumePdf()
-        const url = URL.createObjectURL(blob)
-        const a = document.createElement('a')
-        a.href = url
-        a.download = 'Maitri_Patel_CV.pdf'
-        a.click()
-        URL.revokeObjectURL(url)
+        window.open(RESUME_URL, '_blank', 'noopener,noreferrer')
       } else {
         setLines((prev) => [...prev, ...response.map((t) => ({ type: 'output' as const, text: t }))])
       }

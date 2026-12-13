@@ -1,39 +1,24 @@
 'use client'
 
-import { useState } from 'react'
+import { imgSrc } from '@/lib/imgSrc'
 
 interface Props {
   className?: string
   children?: React.ReactNode
 }
 
-export default function DownloadResumeButton({ className, children }: Props) {
-  const [loading, setLoading] = useState(false)
+export const RESUME_URL = imgSrc('/Maitri_Patel_Resume.pdf')
 
-  const handleDownload = async () => {
-    if (loading) return
-    setLoading(true)
-    try {
-      const { generateResumePdf } = await import('@/lib/generateResumePdf')
-      const blob = await generateResumePdf()
-      const url = URL.createObjectURL(blob)
-      const link = document.createElement('a')
-      link.href = url
-      link.download = 'Maitri_Patel_CV.pdf'
-      document.body.appendChild(link)
-      link.click()
-      link.remove()
-      URL.revokeObjectURL(url)
-    } catch (err) {
-      console.error('Failed to generate resume PDF:', err)
-    } finally {
-      setLoading(false)
-    }
+// Same button as before, but instead of forcing a file download it opens the
+// CV in the browser's PDF viewer (new tab). Visitors can download from there.
+export default function DownloadResumeButton({ className, children }: Props) {
+  const handleOpen = () => {
+    window.open(RESUME_URL, '_blank', 'noopener,noreferrer')
   }
 
   return (
-    <button onClick={handleDownload} disabled={loading} className={className}>
-      {loading ? 'Generating…' : children ?? 'Download CV'}
+    <button type="button" onClick={handleOpen} className={className}>
+      {children ?? 'Download CV'}
     </button>
   )
 }

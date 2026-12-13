@@ -13,7 +13,7 @@ export const resumeData = {
     portfolio: 'maitripatel-portfolio.vercel.app',
   },
   summary:
-    'Software Developer at Kenexai with hands-on experience building scalable web applications using React.js, Next.js, Django REST Framework, Node.js, and PostgreSQL. Started as a Software Developer intern (Dec 2024 – June 2026) and converted to full-time in June 2026. Experienced in role-based dashboards, structured workflows, JWT authentication, and data-driven interfaces.',
+    'Computer Engineering graduate from LJ University, Ahmedabad, currently working as a Software Developer at Kenexai. Joined the company as an intern in December 2024 and was offered a full-time position in June 2026. Specialise in building scalable full-stack applications, including role-based dashboards, secure authentication flows, and data-driven interfaces, using React.js, Next.js, Django REST Framework, and PostgreSQL.',
   experience: [
     {
       company: 'Kenexai',
@@ -40,10 +40,10 @@ export const resumeData = {
   ],
   projects: [
     {
-      name: 'RCF — Smart Exam & Interview Portal',
-      tech: 'React.js, Django REST Framework, PostgreSQL, JWT, Tailwind CSS',
+      name: 'RCF — Candidate Assessment & Hiring Platform',
+      tech: 'React.js, Django REST Framework, PostgreSQL, WebSockets, JWT, Tailwind CSS',
       description:
-        'Multi-role exam and interview platform with admin, candidate, and interviewer workflows — MCQ/programming/SQL evaluation, live monitoring, and JWT-secured RBAC.',
+        'End-to-end hiring platform with online exams (MCQ, programming, SQL), AI voice interviews, interview scheduling, recruitment pipeline, LMS and performance reviews, secured by role-based access control.',
     },
     {
       name: 'DataSetu Platform',

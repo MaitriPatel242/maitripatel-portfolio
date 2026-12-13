@@ -1,12 +1,113 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1e1b4b"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
       <stop offset="100%" stop-color="#312e81"/>
     </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.1" r="0.7">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="800" height="450" fill="url(#g)"/>
-  <rect x="80" y="90" width="640" height="270" rx="16" fill="rgba(99,102,241,0.15)" stroke="rgba(129,140,248,0.4)" stroke-width="2"/>
-  <text x="400" y="220" text-anchor="middle" fill="#c7d2fe" font-family="system-ui,sans-serif" font-size="42" font-weight="700">RCF Portal</text>
-  <text x="400" y="265" text-anchor="middle" fill="#818cf8" font-family="system-ui,sans-serif" font-size="18">Smart Exam &amp; Interview</text>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <g stroke="rgba(165,180,252,0.07)" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M100 0V450M200 0V450M300 0V450M400 0V450M500 0V450M600 0V450M700 0V450"/>
+  </g>
+
+  <!-- app window -->
+  <rect x="60" y="48" width="680" height="354" rx="16" fill="#0b0a1f" fill-opacity="0.85" stroke="rgba(165,180,252,0.35)"/>
+  <rect x="60" y="48" width="680" height="34" rx="16" fill="rgba(99,102,241,0.18)"/>
+  <rect x="60" y="66" width="680" height="16" fill="rgba(99,102,241,0.18)"/>
+  <circle cx="82" cy="65" r="5" fill="#f87171"/><circle cx="100" cy="65" r="5" fill="#fbbf24"/><circle cx="118" cy="65" r="5" fill="#34d399"/>
+  <rect x="300" y="58" width="200" height="14" rx="7" fill="rgba(165,180,252,0.15)"/>
+
+  <!-- sidebar -->
+  <rect x="60" y="82" width="116" height="320" fill="rgba(99,102,241,0.08)"/>
+  <g fill="rgba(165,180,252,0.55)">
+    <rect x="76" y="104" width="22" height="22" rx="6" fill="url(#acc)"/>
+    <rect x="106" y="109" width="52" height="8" rx="4" fill="rgba(224,231,255,0.8)"/>
+    <rect x="76" y="148" width="14" height="14" rx="4" fill="rgba(129,140,248,0.9)"/><rect x="98" y="151" width="60" height="8" rx="4"/>
+    <rect x="76" y="180" width="14" height="14" rx="4"/><rect x="98" y="183" width="48" height="8" rx="4"/>
+    <rect x="76" y="212" width="14" height="14" rx="4"/><rect x="98" y="215" width="56" height="8" rx="4"/>
+    <rect x="76" y="244" width="14" height="14" rx="4"/><rect x="98" y="247" width="40" height="8" rx="4"/>
+    <rect x="76" y="276" width="14" height="14" rx="4"/><rect x="98" y="279" width="52" height="8" rx="4"/>
+  </g>
+  <rect x="68" y="140" width="100" height="30" rx="8" fill="rgba(129,140,248,0.18)"/>
+
+  <!-- code editor card -->
+  <rect x="192" y="98" width="298" height="190" rx="12" fill="#12102e" stroke="rgba(165,180,252,0.25)"/>
+  <rect x="204" y="108" width="62" height="18" rx="9" fill="rgba(129,140,248,0.25)"/>
+  <text x="235" y="121" text-anchor="middle" fill="#c7d2fe" font-family="monospace" font-size="10">solve.py</text>
+  <g font-family="monospace" font-size="11">
+    <text x="206" y="150" fill="#6b7280">1</text><text x="226" y="150" fill="#c084fc">def</text><text x="254" y="150" fill="#60a5fa">two_sum</text><text x="302" y="150" fill="#e5e7eb">(nums, t):</text>
+    <text x="206" y="170" fill="#6b7280">2</text><text x="236" y="170" fill="#e5e7eb">seen = {}</text>
+    <text x="206" y="190" fill="#6b7280">3</text><text x="236" y="190" fill="#c084fc">for</text><text x="260" y="190" fill="#e5e7eb">i, n</text><text x="290" y="190" fill="#c084fc">in</text><text x="306" y="190" fill="#e5e7eb">enumerate(nums):</text>
+    <text x="206" y="210" fill="#6b7280">4</text><text x="246" y="210" fill="#e5e7eb">d = t - n</text>
+    <text x="206" y="230" fill="#6b7280">5</text><text x="246" y="230" fill="#c084fc">if</text><text x="260" y="230" fill="#e5e7eb">d</text><text x="270" y="230" fill="#c084fc">in</text><text x="286" y="230" fill="#e5e7eb">seen:</text><text x="326" y="230" fill="#34d399">return</text>
+    <text x="206" y="250" fill="#6b7280">6</text><text x="246" y="250" fill="#e5e7eb">seen[n] = i</text>
+  </g>
+  <rect x="206" y="262" width="270" height="1" fill="rgba(165,180,252,0.2)"/>
+  <g font-family="system-ui,sans-serif" font-size="10" fill="#a7f3d0">
+    <circle cx="214" cy="274" r="4" fill="#34d399"/><text x="224" y="277">Test 1</text>
+    <circle cx="274" cy="274" r="4" fill="#34d399"/><text x="284" y="277">Test 2</text>
+    <circle cx="334" cy="274" r="4" fill="#34d399"/><text x="344" y="277">Test 3</text>
+    <circle cx="394" cy="274" r="4" fill="#fbbf24"/><text x="404" y="277" fill="#fde68a">Test 4</text>
+  </g>
+
+  <!-- timer + question grid -->
+  <rect x="506" y="98" width="218" height="86" rx="12" fill="#12102e" stroke="rgba(165,180,252,0.25)"/>
+  <text x="522" y="120" fill="#a5b4fc" font-family="system-ui,sans-serif" font-size="10" letter-spacing="1">TIME LEFT</text>
+  <text x="522" y="152" fill="#ffffff" font-family="monospace" font-size="28" font-weight="700">42:18</text>
+  <rect x="522" y="164" width="186" height="6" rx="3" fill="rgba(165,180,252,0.18)"/>
+  <rect x="522" y="164" width="120" height="6" rx="3" fill="url(#acc)"/>
+
+  <rect x="506" y="196" width="218" height="92" rx="12" fill="#12102e" stroke="rgba(165,180,252,0.25)"/>
+  <g>
+    <rect x="522" y="210" width="22" height="22" rx="6" fill="#34d399" fill-opacity="0.85"/>
+    <rect x="552" y="210" width="22" height="22" rx="6" fill="#34d399" fill-opacity="0.85"/>
+    <rect x="582" y="210" width="22" height="22" rx="6" fill="#34d399" fill-opacity="0.85"/>
+    <rect x="612" y="210" width="22" height="22" rx="6" fill="#818cf8"/>
+    <rect x="642" y="210" width="22" height="22" rx="6" fill="rgba(165,180,252,0.2)"/>
+    <rect x="672" y="210" width="22" height="22" rx="6" fill="rgba(165,180,252,0.2)"/>
+    <rect x="522" y="242" width="22" height="22" rx="6" fill="rgba(165,180,252,0.2)"/>
+    <rect x="552" y="242" width="22" height="22" rx="6" fill="rgba(165,180,252,0.2)"/>
+    <rect x="582" y="242" width="22" height="22" rx="6" fill="rgba(165,180,252,0.2)"/>
+    <rect x="612" y="242" width="22" height="22" rx="6" fill="rgba(165,180,252,0.2)"/>
+  </g>
+
+  <!-- AI interview waveform -->
+  <rect x="192" y="302" width="298" height="84" rx="12" fill="#12102e" stroke="rgba(165,180,252,0.25)"/>
+  <circle cx="222" cy="344" r="16" fill="url(#acc)"/>
+  <path d="M222 336v10M217 340v2M227 339v4" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <g fill="url(#acc)">
+    <rect x="252" y="338" width="4" height="12" rx="2"/><rect x="262" y="330" width="4" height="28" rx="2"/>
+    <rect x="272" y="322" width="4" height="44" rx="2"/><rect x="282" y="334" width="4" height="20" rx="2"/>
+    <rect x="292" y="326" width="4" height="36" rx="2"/><rect x="302" y="336" width="4" height="16" rx="2"/>
+    <rect x="312" y="320" width="4" height="48" rx="2"/><rect x="322" y="332" width="4" height="24" rx="2"/>
+    <rect x="332" y="340" width="4" height="8" rx="2"/><rect x="342" y="328" width="4" height="32" rx="2"/>
+    <rect x="352" y="334" width="4" height="20" rx="2"/><rect x="362" y="322" width="4" height="44" rx="2"/>
+    <rect x="372" y="336" width="4" height="16" rx="2"/><rect x="382" y="328" width="4" height="32" rx="2"/>
+    <rect x="392" y="338" width="4" height="12" rx="2"/><rect x="402" y="332" width="4" height="24" rx="2"/>
+    <rect x="412" y="340" width="4" height="8" rx="2"/>
+  </g>
+  <rect x="432" y="316" width="44" height="18" rx="9" fill="rgba(239,68,68,0.2)"/>
+  <circle cx="443" cy="325" r="3" fill="#ef4444"/>
+  <text x="451" y="328" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="9" font-weight="700">LIVE</text>
+
+  <!-- score donut -->
+  <rect x="506" y="302" width="218" height="84" rx="12" fill="#12102e" stroke="rgba(165,180,252,0.25)"/>
+  <circle cx="552" cy="344" r="24" fill="none" stroke="rgba(165,180,252,0.18)" stroke-width="8"/>
+  <circle cx="552" cy="344" r="24" fill="none" stroke="url(#acc)" stroke-width="8" stroke-linecap="round" stroke-dasharray="125 151" transform="rotate(-90 552 344)"/>
+  <text x="552" y="349" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="13" font-weight="700">83%</text>
+  <g fill="rgba(165,180,252,0.5)">
+    <rect x="596" y="326" width="100" height="8" rx="4"/>
+    <rect x="596" y="344" width="78" height="8" rx="4"/>
+    <rect x="596" y="362" width="58" height="8" rx="4" fill="#34d399" fill-opacity="0.7"/>
+  </g>
 </svg>

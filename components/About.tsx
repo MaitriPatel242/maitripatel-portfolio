@@ -77,13 +77,16 @@ export default function About() {
         >
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed text-lg">
             I am a{' '}
+            <span className="text-indigo-500 dark:text-indigo-400 font-medium">Computer Engineering</span> graduate
+            from LJ University, Ahmedabad, currently working as a{' '}
             <span className="text-indigo-500 dark:text-indigo-400 font-medium">Software Developer</span> at{' '}
-            <span className="text-indigo-500 dark:text-indigo-400 font-medium">Kenexai</span>, based in Ahmedabad.
-            I joined as a Software Developer intern (Dec 2024 – June 2026) and converted to full-time in June 2026.
+            <span className="text-indigo-500 dark:text-indigo-400 font-medium">Kenexai</span>. I joined the company as
+            an intern in December 2024 and was offered a full-time position in June 2026.
           </p>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed text-lg mt-4">
-            I build scalable apps with React.js, Next.js, Django REST Framework, and PostgreSQL — focusing on
-            role-based dashboards, structured workflows, JWT auth, and usable, data-driven interfaces.
+            I specialise in building scalable full-stack applications, including role-based dashboards, secure
+            authentication flows, and data-driven interfaces. My core stack includes React.js, Next.js, Django REST
+            Framework, and PostgreSQL.
           </p>
           <div className="mt-8">
             <DownloadResumeButton className="inline-flex items-center gap-2 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 disabled:opacity-70 disabled:cursor-wait text-white rounded-lg font-medium transition-all duration-300 hover:shadow-lg hover:shadow-indigo-500/25 hover:-translate-y-0.5">
