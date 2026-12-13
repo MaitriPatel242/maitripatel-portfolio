@@ -1,4 +1,4 @@
-// Generates public/images/og-image.png at build time using @resvg/resvg-js.
+// Generates public/images/og-maitri-patel.png at build time using @resvg/resvg-js.
 // Run via: node scripts/generate-og.mjs  (called from package.json prebuild)
 // Centered layout (no photo) so it still reads well when chat apps crop the preview.
 
@@ -9,7 +9,9 @@ import { Resvg } from '@resvg/resvg-js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const root = join(__dirname, '..')
-const out = join(root, 'public', 'images', 'og-image.png')
+// File name was changed from og-image.png so chat apps (Teams, LinkedIn…) that cached
+// the old share image fetch the new one. Bump the name again if you ever need to force it.
+const out = join(root, 'public', 'images', 'og-maitri-patel.png')
 
 const tags = ['React', 'Next.js', 'Node.js', 'Django', 'PostgreSQL']
 const tagW = 150

@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     images: [
       {
-        url: `${BASE}/images/og-image.png`,
+        url: `${BASE}/images/og-maitri-patel.png`,
         width: 1200,
         height: 630,
         alt: 'Maitri Patel — Software Developer',
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
     title: 'Maitri Patel | Software Developer',
     description:
       'Software Developer at Kenexai — React.js, Next.js, Django REST Framework, and PostgreSQL.',
-    images: [`${BASE}/images/og-image.png`],
+    images: [`${BASE}/images/og-maitri-patel.png`],
   },
 
   category: 'technology',
